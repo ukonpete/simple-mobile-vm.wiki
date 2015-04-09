@@ -11,7 +11,7 @@ Written in Java to run on Android.
 ## Details
 
   * [VMLanguage](VMLanguage)
-  * [VMBasics VM Basics]
+  * [VMMemory](VMMemory)
   * [VMUseage How to Use VM]
 
 ## Notes
