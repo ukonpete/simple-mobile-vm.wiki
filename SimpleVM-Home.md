@@ -10,7 +10,7 @@ Written in Java to run on Android.
 
 ## Details
 
-  * [VMLanguage VM Language]
+  * [VMLanguage](VMLanguage)
   * [CommandParameters Command Parameters]
   * [VMBasics VM Basics]
   * [VMUseage How to Use VM]
