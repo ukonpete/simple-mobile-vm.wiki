@@ -33,23 +33,23 @@
 (Not) - No Parameters - If the top of the stack is 0 replace with a 1; else replace with a 0
 
 ### Stack Manipulation
-* **PUSHC** (Push Constant) - One Parameter - Put the argument on the stack
-* **PUSH** (Push) - One Parameter - Put the contents of the location specified by the argument on the stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)
-* **POPC** (Pop Constant) - One Parameter - Put the top of the stack into the location specified by the argument. stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)
+* **PUSHC** (Push Constant) - [Command-Parameters](One Parameter) - Put the argument on the stack
+* **PUSH** (Push) - [Command-Parameters](One Parameter) - Put the contents of the location specified by the argument on the stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)
+* **POPC** (Pop Constant) - [Command-Parameters](One Parameter) - Put the top of the stack into the location specified by the argument. stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)
 * **POP** (Pop) - No Parameters - Put the second value on the stack into the location specified by the top of the stack
 * **CONTENTS** (Contents) - No Parameters - Replace the top of the stack with the contents of the location specified by the top of the stack
 
 ### Control
 * **BRANCH**
-(Branch - One Parameter) - Set the program counter to the location specified by the argument. (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
+(Branch) - [Command-Parameters](One Parameter) - Set the program counter to the location specified by the argument. (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
 * **JUMP**
-(Jump - No Parameters) - Set the program counter to the top of the stack
+(Jump) - No Parameters - Set the program counter to the top of the stack
 * **BREQL**
-(Branch if Equal) - One Parameter - If the top of the stack is 0, branch to the argument (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
+(Branch if Equal) - [Command-Parameters](One Parameter) - If the top of the stack is 0, branch to the argument (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
 * **BRLSS**
-(Branch if Less Than) - One Parameter - If the top of the stack is less than 0, branch to the argument (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
+(Branch if Less Than) - [Command-Parameters](One Parameter) - If the top of the stack is less than 0, branch to the argument (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
 * **BRGTR**
-(Branch if Greater Than) - One Parameter - If the top of the stack is greater than 0, branch to the argument (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
+(Branch if Greater Than) - [Command-Parameters](One Parameter) - If the top of the stack is greater than 0, branch to the argument (Argument Can be an actual memory value, a tag that matches a line of code, or a variable)
 * **HALT**
 (Halt) - No Parameters - Stop the Machine
 
