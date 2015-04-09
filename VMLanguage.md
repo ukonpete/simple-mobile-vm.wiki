@@ -34,12 +34,11 @@
 (Not) - No Parameters - If the top of the stack is 0 replace with a 1; else replace with a 0
 
 ### Stack Manipulation
-|| *Command Keyword* || *Command* || *Arguments?* || *Description* ||
-||PUSHC||Push Constant||Yes||Put the argument on the stack||
-||PUSH||Push||Yes||Put the contents of the location specified by the argument on the stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)||
-||POPC||Pop Constant||Yes||Put the top of the stack into the location specified by the argument. stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)||
-||POP||Pop||No||Put the second value on the stack into the location specified by the top of the stack||
-||CONTENTS||Contents||No||Replace the top of the stack with the contents of the location specified by the top of the stack||
+* **PUSHC** (Push Constant) - One Parameter - Put the argument on the stack
+* **PUSH** (Push) - One Parameter - Put the contents of the location specified by the argument on the stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)
+* **POPC** (Pop Constant) - One Parameter - Put the top of the stack into the location specified by the argument. stack (Argument Can be an actual memory value, a tag that matches a line of code or a variable)
+* **POP** (Pop) - No Parameters - Put the second value on the stack into the location specified by the top of the stack
+* **CONTENTS** (Contents) - No Parameters - Replace the top of the stack with the contents of the location specified by the top of the stack
 
 ### Control
 || *Command Keyword* || *Command* || *Arguments?* || *Description* ||
