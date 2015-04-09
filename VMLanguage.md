@@ -2,8 +2,7 @@
 
 # VM Language
 
-
-## Details
+## Commands
 
 ### Arithmetic 
 * **ADD**
