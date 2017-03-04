@@ -16,8 +16,7 @@ Written in Java to run on Android.
 
 ## Notes
 
-  * To run instructions sets at this time in the app, you will have to manually copy them from simpleMobileVMApp\instructions to the device under /data/data/com.slickpath.mobile.android.simple.vm.app/files
-  * simpleMobileVMLib and simpleMobileVMLib-test are not useful at this time.  They are meant to migrate the code form an AndroidLibrary project into a java jar
+  * Several instruction files are included in the app for running simple programs in the VM. They are part of the assets of the app.
 
 ## Javadoc
 
