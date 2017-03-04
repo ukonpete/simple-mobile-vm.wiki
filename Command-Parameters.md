@@ -3,6 +3,7 @@
 **Currently all commands can either have 0 or 1 parameters** - @see [VMLanguage Commands](VMLanguage)
 
 Parameters for the commands can be in 3 forms:
+  * **No parameter**. The command does not need a parameter.
   * **An actual location in memory**.  The VM holds 500 memory locations. Each Memory location is the size of a int in Java.  The values of memory that can be used are 0 – 250.
     * EX: PUSH 50
   * **A Tag**.  Tags are named locations in a source file. Similar to Labels for GOTO statements in C#/Basic.  They are formatted using right and right brackets ] and [ as beginning and ending delimiters with any string in-between. NOTE:  The line where the tag is defined is ignored as an actual executable line.  In other words the Tag refers to the next executable line of code
