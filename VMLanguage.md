@@ -25,7 +25,7 @@
 (Greater Than) - No Parameters - If the top of the stack is greater than the value below it, push a 1; else push a 0
 * **LESS**
 (Less Than) - No Parameters - If the top of the stack is less than the value below it, push a 1; else push a 0
-* ** GTREQL**
+* **GTREQL**
 (Greater Than or Equal To) - No Parameters - If the top of the stack is greater than or equal to the value below it, push a 1; else push a 0
 * **LSSEQL**
 (Less than or Equal To) - No Parameters - If the top of the stack is less than or equal to the value below it, push a 1; else push a 0
