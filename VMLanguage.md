@@ -1,5 +1,3 @@
-<wiki:toc max_depth="5" />
-
 # VM Language
 
 ## Commands
