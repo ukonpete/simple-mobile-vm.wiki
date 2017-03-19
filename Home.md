@@ -12,6 +12,7 @@ Written in Java to run on Android.
 
   * [Language](VMLanguage)
   * [Memory](VMMemory)
+  * [Command Parameters](Command-Parameters)
   * [How to Use VM](VMUseage)
 
 ## Notes
