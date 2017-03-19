@@ -21,4 +21,5 @@ Written in Java to run on Android.
 
 ## Javadoc
 
-See javadoc directory in the project source directory under /simple-mobile-vm/simpleMobileVMApp/javadoc/
+See javadoc directory in the project source directory under:
+* `/simple-mobile-vm/simpleMobileVMApp/javadoc/`
