@@ -10,9 +10,9 @@ Written in Java to run on Android.
 
 ## Details
 
+  * [Command Parameters](Command-Parameters)
   * [Language](VMLanguage)
   * [Memory](VMMemory)
-  * [Command Parameters](Command-Parameters)
   * [How to Use VM](VMUseage)
 
 ## Notes
