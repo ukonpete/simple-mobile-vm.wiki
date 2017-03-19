@@ -1,4 +1,4 @@
-##Memory
+## Memory
 
 Memory is broken into 3 parts.
   * **Temp memory (Volatile/Free)**:  This memory is where data for the executing code is stored. Its size is 500 locations, where each location is the size of a Java int.  It is used basically for direct access to a particular memory location, and is often used only for storage by user code via parameters.
