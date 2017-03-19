@@ -1,4 +1,4 @@
-##How to USE the VM
+## How to USE the VM
 
 All code must be written in a text editor separate from the VM. It can then be loaded into the VM by using the Demo VM app, (it looks into the assets folder of the app).  
 
