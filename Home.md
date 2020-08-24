@@ -6,7 +6,7 @@ Written by Pete Procopio
 
 Simple machine language virtual machine. A small but powerful language to execute code. Based on an article by Jonathan Amsterdam in BYTE Magazine circa 1985.
 
-Written in Java to run on Android.
+Written in ~~Java~~ Kotlin to run on Android.
 
 ## Details
 
